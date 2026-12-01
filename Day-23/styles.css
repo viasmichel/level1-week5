@@ -1,0 +1,58 @@
+/* TODO: Add your page's spacing, readable text, and responsive layout. */
+/* General page styling*/
+*{box-sizing: border-box;}
+/* Check the result around 320px and 1280px wide. */
+body {
+  font-family: Arial, sans-serif;
+line-height: 1.6;
+margin: 0;
+padding: 20px;
+background-color: #f2f5f2;
+color:#333;
+}
+
+main {
+max-width: 800px;
+width: 100%;
+margin: 40px auto;
+padding: 30px;
+background-color: white;
+border-radius: 10px;
+}
+h1 {
+  color:#245c3b
+}
+button {
+  background-color: #245c3b;
+  color: white;
+  border:none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover{
+  background-color: #173d27;
+
+}
+button:focus-visible{
+  outline: 3px solid #d18b20;
+  outline-offset: 3px;
+}
+#message{
+  margin-top: 25px;
+  padding: 15px;
+  background-color: #e8f2e9;
+  border-radius: 5px;
+}
+/*Responsive layout*/
+@media (max-width: 600px) {
+  body{padding: 10px;}}
+  
+  main {
+    margin: 15px auto;
+    padding: 20px 15px;
+  }
+  h1 {
+    font-size: 24px;
+  }
